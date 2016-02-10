@@ -26,3 +26,6 @@ V1.1
 
 V1.2
 - programmatic generation of UI elements to allow easy customization (colors, sizes,…)
+
+V1.3
+- Apple Watch App (might not be needed for the initial goal, but I would like to play around with it)
