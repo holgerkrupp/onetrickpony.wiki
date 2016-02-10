@@ -29,3 +29,4 @@ V1.2
 
 V1.3
 - Apple Watch App (might not be needed for the initial goal, but I would like to play around with it)
+* possibility to transfer episodes to the watch storage to be able to listen to the episodes without the phone
