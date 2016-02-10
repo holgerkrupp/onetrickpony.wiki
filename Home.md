@@ -20,7 +20,8 @@ For the first version following features are missing (according to my own ideas)
 #V1.1
 - Streaming support
 - Integration of push notifications (backend to send push notifications will not be part of this version, shall be handled by third party Wordpress Plugin or other solutions)
-- mini player in episode list
+- mini player in Episode list
+- Force Touch on Episode List to see chapters
 
 #V1.2
 - programmatic generation of UI elements to allow easy customization (colors, sizes,…)
