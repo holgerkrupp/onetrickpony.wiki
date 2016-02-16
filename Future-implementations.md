@@ -1,4 +1,6 @@
-# Feed refresh
+This page shall layout how implementation of future functions will be done. The detail of the description is based on the motivation while writing it.
+
+### Feed refresh
 
 To refresh the feed two options will be implemented:
 * fetch (UIBackgroundModes) to update the feed every 24 hours
