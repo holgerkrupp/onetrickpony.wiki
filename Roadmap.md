@@ -5,7 +5,7 @@ For the first version following features are missing (according to my own ideas)
 - chapters shall be read from mp3 and m4a files and shown within the app
 - sleep timer to automatically stop the audio needs to be integrated (DONE)
 - lockscreen and controllcenter controlls need to be finished
-- download/cancel/stop button needs to be updated/integrated (DONE)
+- download/cancel/stop button needs to be updated/integrated
 - information which element is playing within the list of episodes
 
 #V1.1
