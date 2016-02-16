@@ -3,9 +3,9 @@ For the first version following features are missing (according to my own ideas)
 #V1.0
 - automatic deletion of episode files after listening (or after xx MB of files have been downloaded)
 - chapters shall be read from mp3 and m4a files and shown within the app
-- sleep timer to automatically stop the audio needs to be integrated
+- sleep timer to automatically stop the audio needs to be integrated (DONE)
 - lockscreen and controllcenter controlls need to be finished
-- download/cancel/stop button needs to be updated/integrated
+- download/cancel/stop button needs to be updated/integrated (DONE)
 - information which element is playing within the list of episodes
 
 #V1.1
