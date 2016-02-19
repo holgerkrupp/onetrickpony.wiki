@@ -7,6 +7,7 @@ For the first version following features are missing (according to my own ideas)
 - lockscreen and controllcenter controlls need to be finished
 - download/cancel/stop button needs to be updated/integrated
 - information which element is playing within the list of episodes
+- automatic download of new episodes (DONE)
 
 #V1.1
 - Streaming support
