@@ -8,8 +8,8 @@ For the first version following features are missing (according to my own ideas)
 - information which element is playing within the list of episodes (DONE)
 - automatic download of new episodes (DONE)
 - Streaming support (DONE)
-- programmatic generation of UI elements to allow easy customization (colors, sizes,…)
-- localization in English and German
+- programmatic generation of UI elements to allow easy customization (colors, sizes,…) (DONE)
+- localization in English and German (DONE)
 
 #V1.1
 
