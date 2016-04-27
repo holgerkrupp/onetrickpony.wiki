@@ -18,10 +18,14 @@ This Version matures the core of the App.
 - The Player item shall be separated from the View Controller (dumb beginners mistake I did there)
 - The Chapters shall be read from mp3s and m4a files
 - Podlove deeplinking shall be implemented
+- Browser for links in Shownotes
+- Link to episodes on website
 
 It is scheduled for end of May.
 
 #V1.2
+
+This version enhances the usability and feedback of the app
 
 - mini player in Episode list
 - status bar if no connection and/or ongoing download of feed
@@ -31,3 +35,6 @@ It is scheduled for end of May.
 - Apple Watch App (might not be needed for the initial goal, but I would like to play around with it)
 -- possibility to transfer episodes to the watch storage to be able to listen to the episodes without the phone
 - Server initialised Integration of push notifications (back end to send push notifications will not be part of this version, shall be handled by third party Wordpress Plugin or other solutions)
+
+#Further Ideas
+- Feedback function to enable a back channel from listeners to podcast producers
