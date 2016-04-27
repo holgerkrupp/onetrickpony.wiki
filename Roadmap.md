@@ -24,6 +24,7 @@ It is scheduled for end of May.
 #V1.2
 
 - mini player in Episode list
+- status bar if no connection and/or ongoing download of feed
 - Force Touch on Episode List to see chapters
 
 #V1.3
